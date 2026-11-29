@@ -1,14 +1,14 @@
 {
     "##": "Upstream (ygguorun/scoop-bucket) pinned 3.2.3.1 and no longer resolves: PixPin renamed the portable artifact from PixPin_cn_zh-cn_<ver>.zip to PixPin_win_<ver>.zip and moved downloads to down.pixpin.cn, so the old checkver regex matched nothing. This manifest tracks the new naming.",
-    "version": "3.6.6.0",
+    "version": "3.6.7.0",
     "description": "A free screenshot, pin-to-screen and OCR tool for Windows and macOS.",
     "homepage": "https://pixpin.cn/",
     "license": {
         "identifier": "Freeware",
         "url": "https://pixpin.cn/docs/policy/tos_zh_CN"
     },
-    "url": "https://down.pixpin.cn/PixPin_win_3.6.6.0.zip",
-    "hash": "cc49fbdd8e8d2cd98aeba5e749f2f9828517ecd06d201ca5ce1d4e2efd9ecc8e",
+    "url": "https://down.pixpin.cn/PixPin_win_3.6.7.0.zip",
+    "hash": "54df476e908f62de46e24d32450599f87e9d815dab452acfbe1d48985248c69b",
     "extract_dir": "PixPin",
     "shortcuts": [
         [
